@@ -1,5 +1,4 @@
-## introduction
-[wiki]
+## [introduction]
 
 
-[wiki]: https://github.com/SimonMTS/Smts_Base/wiki
+[introduction]: https://github.com/SimonMTS/Smts_Base/wiki
